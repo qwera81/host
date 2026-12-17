@@ -12,7 +12,7 @@ app.get('/go', (req, res) => {
   if (!q) return res.redirect('/');
   if (!/^https?:\/\//i.test(q)) {
     q = /^[\w-]+(\.[\w-]+)+(\/.*)?$/.test(q) ? 'https://' + q
-      : 'https://duckduckgo.com/html/?q=' + encodeURIComponent(q);
+      : 'https://www.bing.com/search?q=' + encodeURIComponent(q);
   }
   res.redirect('/proxy/' + q);
 });
