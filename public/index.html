@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Web Proxy Browser</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#14151a;color:#eee;font:16px system-ui}
+main{width:min(640px,92vw);text-align:center}
+h1{font-size:2rem;margin:0 0 .3em}p{color:#9aa}
+form{display:flex;gap:8px;margin:1.5em 0}
+input{flex:1;padding:14px 18px;border-radius:999px;border:1px solid #333;background:#1e1f26;color:#eee;font-size:1rem}
+button{padding:14px 22px;border:0;border-radius:999px;background:#3b82f6;color:#fff;font-size:1rem;cursor:pointer}
+small{color:#778;display:block;margin-top:2em}
+</style></head><body><main>
+<h1>Web Proxy Browser</h1>
+<p>Browse through this server's connection. No ad blocking, no popup restrictions.</p>
+<form action="/go" method="get"><input name="q" placeholder="Search or enter a website" autofocus><button>Go</button></form>
+<small>Sites see this server's IP, not yours. Not encrypted end-to-end: the server operator can see traffic. Don't log into sensitive accounts.</small>
+</main></body></html>
